@@ -1,0 +1,240 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\AC\\source\\repos\\HRMS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E11884C0-5B0C-4D3A-A3AB-27429D8A100D}|HRMS\\HRMS.csproj|c:\\users\\ac\\source\\repos\\hrms\\hrms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11884C0-5B0C-4D3A-A3AB-27429D8A100D}|HRMS\\HRMS.csproj|solutionrelative:hrms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11884C0-5B0C-4D3A-A3AB-27429D8A100D}|HRMS\\HRMS.csproj|c:\\users\\ac\\source\\repos\\hrms\\hrms\\views\\leave\\manage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E11884C0-5B0C-4D3A-A3AB-27429D8A100D}|HRMS\\HRMS.csproj|solutionrelative:hrms\\views\\leave\\manage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11884C0-5B0C-4D3A-A3AB-27429D8A100D}|HRMS\\HRMS.csproj|c:\\users\\ac\\source\\repos\\hrms\\hrms\\controllers\\selfcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11884C0-5B0C-4D3A-A3AB-27429D8A100D}|HRMS\\HRMS.csproj|solutionrelative:hrms\\controllers\\selfcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11884C0-5B0C-4D3A-A3AB-27429D8A100D}|HRMS\\HRMS.csproj|c:\\users\\ac\\source\\repos\\hrms\\hrms\\views\\leave\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E11884C0-5B0C-4D3A-A3AB-27429D8A100D}|HRMS\\HRMS.csproj|solutionrelative:hrms\\views\\leave\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11884C0-5B0C-4D3A-A3AB-27429D8A100D}|HRMS\\HRMS.csproj|c:\\users\\ac\\source\\repos\\hrms\\hrms\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E11884C0-5B0C-4D3A-A3AB-27429D8A100D}|HRMS\\HRMS.csproj|solutionrelative:hrms\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11884C0-5B0C-4D3A-A3AB-27429D8A100D}|HRMS\\HRMS.csproj|c:\\users\\ac\\source\\repos\\hrms\\hrms\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E11884C0-5B0C-4D3A-A3AB-27429D8A100D}|HRMS\\HRMS.csproj|solutionrelative:hrms\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11884C0-5B0C-4D3A-A3AB-27429D8A100D}|HRMS\\HRMS.csproj|c:\\users\\ac\\source\\repos\\hrms\\hrms\\controllers\\attendancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11884C0-5B0C-4D3A-A3AB-27429D8A100D}|HRMS\\HRMS.csproj|solutionrelative:hrms\\controllers\\attendancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11884C0-5B0C-4D3A-A3AB-27429D8A100D}|HRMS\\HRMS.csproj|c:\\users\\ac\\source\\repos\\hrms\\hrms\\controllers\\reportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11884C0-5B0C-4D3A-A3AB-27429D8A100D}|HRMS\\HRMS.csproj|solutionrelative:hrms\\controllers\\reportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11884C0-5B0C-4D3A-A3AB-27429D8A100D}|HRMS\\HRMS.csproj|c:\\users\\ac\\source\\repos\\hrms\\hrms\\views\\reports\\employee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E11884C0-5B0C-4D3A-A3AB-27429D8A100D}|HRMS\\HRMS.csproj|solutionrelative:hrms\\views\\reports\\employee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11884C0-5B0C-4D3A-A3AB-27429D8A100D}|HRMS\\HRMS.csproj|c:\\users\\ac\\source\\repos\\hrms\\hrms\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E11884C0-5B0C-4D3A-A3AB-27429D8A100D}|HRMS\\HRMS.csproj|solutionrelative:hrms\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11884C0-5B0C-4D3A-A3AB-27429D8A100D}|HRMS\\HRMS.csproj|c:\\users\\ac\\source\\repos\\hrms\\hrms\\views\\reports\\leave.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E11884C0-5B0C-4D3A-A3AB-27429D8A100D}|HRMS\\HRMS.csproj|solutionrelative:hrms\\views\\reports\\leave.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11884C0-5B0C-4D3A-A3AB-27429D8A100D}|HRMS\\HRMS.csproj|c:\\users\\ac\\source\\repos\\hrms\\hrms\\views\\reports\\attendance.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E11884C0-5B0C-4D3A-A3AB-27429D8A100D}|HRMS\\HRMS.csproj|solutionrelative:hrms\\views\\reports\\attendance.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\AC\\source\\repos\\HRMS\\HRMS\\Program.cs",
+              "RelativeDocumentMoniker": "HRMS\\Program.cs",
+              "ToolTip": "C:\\Users\\AC\\source\\repos\\HRMS\\HRMS\\Program.cs",
+              "RelativeToolTip": "HRMS\\Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAADQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T12:48:28.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SelfController.cs",
+              "DocumentMoniker": "C:\\Users\\AC\\source\\repos\\HRMS\\HRMS\\Controllers\\SelfController.cs",
+              "RelativeDocumentMoniker": "HRMS\\Controllers\\SelfController.cs",
+              "ToolTip": "C:\\Users\\AC\\source\\repos\\HRMS\\HRMS\\Controllers\\SelfController.cs",
+              "RelativeToolTip": "HRMS\\Controllers\\SelfController.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAgwC0AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T11:50:36.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AttendanceController.cs",
+              "DocumentMoniker": "C:\\Users\\AC\\source\\repos\\HRMS\\HRMS\\Controllers\\AttendanceController.cs",
+              "RelativeDocumentMoniker": "HRMS\\Controllers\\AttendanceController.cs",
+              "ToolTip": "C:\\Users\\AC\\source\\repos\\HRMS\\HRMS\\Controllers\\AttendanceController.cs",
+              "RelativeToolTip": "HRMS\\Controllers\\AttendanceController.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAuwJsAAAByAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T11:55:05.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\AC\\source\\repos\\HRMS\\HRMS\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "HRMS\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\AC\\source\\repos\\HRMS\\HRMS\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "HRMS\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T11:44:41.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\AC\\source\\repos\\HRMS\\HRMS\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "HRMS\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\AC\\source\\repos\\HRMS\\HRMS\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "HRMS\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T11:42:43.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Employee.cshtml",
+              "DocumentMoniker": "C:\\Users\\AC\\source\\repos\\HRMS\\HRMS\\Views\\Reports\\Employee.cshtml",
+              "RelativeDocumentMoniker": "HRMS\\Views\\Reports\\Employee.cshtml",
+              "ToolTip": "C:\\Users\\AC\\source\\repos\\HRMS\\HRMS\\Views\\Reports\\Employee.cshtml",
+              "RelativeToolTip": "HRMS\\Views\\Reports\\Employee.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T11:36:45.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\AC\\source\\repos\\HRMS\\HRMS\\Views\\Employee\\Index.cshtml",
+              "RelativeDocumentMoniker": "HRMS\\Views\\Employee\\Index.cshtml",
+              "ToolTip": "C:\\Users\\AC\\source\\repos\\HRMS\\HRMS\\Views\\Employee\\Index.cshtml",
+              "RelativeToolTip": "HRMS\\Views\\Employee\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T11:49:37.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Leave.cshtml",
+              "DocumentMoniker": "C:\\Users\\AC\\source\\repos\\HRMS\\HRMS\\Views\\Reports\\Leave.cshtml",
+              "RelativeDocumentMoniker": "HRMS\\Views\\Reports\\Leave.cshtml",
+              "ToolTip": "C:\\Users\\AC\\source\\repos\\HRMS\\HRMS\\Views\\Reports\\Leave.cshtml",
+              "RelativeToolTip": "HRMS\\Views\\Reports\\Leave.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T11:36:07.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Attendance.cshtml",
+              "DocumentMoniker": "C:\\Users\\AC\\source\\repos\\HRMS\\HRMS\\Views\\Reports\\Attendance.cshtml",
+              "RelativeDocumentMoniker": "HRMS\\Views\\Reports\\Attendance.cshtml",
+              "ToolTip": "C:\\Users\\AC\\source\\repos\\HRMS\\HRMS\\Views\\Reports\\Attendance.cshtml",
+              "RelativeToolTip": "HRMS\\Views\\Reports\\Attendance.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T11:35:12.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ReportController.cs",
+              "DocumentMoniker": "C:\\Users\\AC\\source\\repos\\HRMS\\HRMS\\Controllers\\ReportController.cs",
+              "RelativeDocumentMoniker": "HRMS\\Controllers\\ReportController.cs",
+              "ToolTip": "C:\\Users\\AC\\source\\repos\\HRMS\\HRMS\\Controllers\\ReportController.cs",
+              "RelativeToolTip": "HRMS\\Controllers\\ReportController.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAkwGgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T11:21:38.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Manage.cshtml",
+              "DocumentMoniker": "C:\\Users\\AC\\source\\repos\\HRMS\\HRMS\\Views\\Leave\\Manage.cshtml",
+              "RelativeDocumentMoniker": "HRMS\\Views\\Leave\\Manage.cshtml",
+              "ToolTip": "C:\\Users\\AC\\source\\repos\\HRMS\\HRMS\\Views\\Leave\\Manage.cshtml",
+              "RelativeToolTip": "HRMS\\Views\\Leave\\Manage.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAABIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T11:19:47.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\AC\\source\\repos\\HRMS\\HRMS\\Views\\Leave\\Create.cshtml",
+              "RelativeDocumentMoniker": "HRMS\\Views\\Leave\\Create.cshtml",
+              "ToolTip": "C:\\Users\\AC\\source\\repos\\HRMS\\HRMS\\Views\\Leave\\Create.cshtml",
+              "RelativeToolTip": "HRMS\\Views\\Leave\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T11:17:37.984Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

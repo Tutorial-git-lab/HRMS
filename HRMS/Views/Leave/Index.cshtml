@@ -1,0 +1,39 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@model IEnumerable<HRMS.Models.Leave>
+@{
+    ViewData["Title"] = "My Leaves";
+}
+
+<h2>My Leave Requests</h2>
+
+<p>
+    <strong>Leave Balance:</strong>
+    Sick: @ViewBag.LeaveBalance.SickLeaveBalance |
+    Vacation: @ViewBag.LeaveBalance.VacationLeaveBalance
+</p>
+
+<a class="btn btn-success mb-2" asp-action="Create">Submit Leave Request</a>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>Type</th>
+            <th>Start Date</th>
+            <th>End Date</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var l in Model)
+        {
+            <tr>
+                <td>@l.LeaveType</td>
+                <td>@l.StartDate.ToShortDateString()</td>
+                <td>@l.EndDate.ToShortDateString()</td>
+                <td>@l.Status</td>
+            </tr>
+        }
+    </tbody>
+</table>

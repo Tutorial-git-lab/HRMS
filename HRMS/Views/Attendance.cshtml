@@ -1,0 +1,41 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    ViewData["Title"] = "Attendance";
+}
+
+<h2>Attendance</h2>
+
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success">@TempData["Success"]</div>
+}
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger">@TempData["Error"]</div>
+}
+
+<div class="mb-3">
+    @if (ViewBag.TodayAttendance == null || !ViewBag.TodayAttendance.ClockInTime.HasValue)
+    {
+        <form method="post" asp-action="ClockIn">
+            <button type="submit" class="btn btn-success">Clock In</button>
+        </form>
+    }
+    else if (!ViewBag.TodayAttendance.ClockOutTime.HasValue)
+    {
+        <p>Clocked in at: @ViewBag.TodayAttendance.ClockInTime.ToString("hh:mm tt")</p>
+        <form method="post" asp-action="ClockOut">
+            <button type="submit" class="btn btn-warning">Clock Out</button>
+        </form>
+    }
+    else
+    {
+        <p>Clocked in at: @ViewBag.TodayAttendance.ClockInTime.ToString("hh:mm tt")</p>
+        <p>Clocked out at: @ViewBag.TodayAttendance.ClockOutTime.ToString("hh:mm tt")</p>
+        <p>Total Hours: @ViewBag.TodayAttendance.TotalHours.ToString("0.00")</p>
+    }
+</div>
+
+
